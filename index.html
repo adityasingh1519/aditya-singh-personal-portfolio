@@ -102,7 +102,7 @@
         </ul>
       </nav>
 
-      <a target="_blank" href="https://drive.google.com/file/d/1whtVhGv47Dw5OUDWs2Ll3oxBY3C59vrD/view?usp=sharing"
+      <a target="_blank" href="https://drive.google.com/file/d/1lBrtjR-xe6FeUiVVxpGqyZVKwExa-vrp/view"
         class="btn btn-primary border-0 outline-0">Download Resume</a>
 
       <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
@@ -132,8 +132,8 @@
               I’m <span class="span">Aditya Singh</span>
             </h1>
 
-            <p class="hero-text"> Thank you for stopping by! Feel free to look around and connect with me if you
-              resonate with my work or have a project in mind that you'd like me to bring to life. </p>
+            <p class="hero-text"> Software Engineer building scalable full-stack applications and production agentic
+              AI systems with LangGraph, FastAPI, React, RAG, and MCP. </p>
           </div>
         </div>
       </section>
@@ -164,6 +164,9 @@
                         <span class="card-badge">LLM Workflows</span>
                         <span class="card-badge">Agentic Systems</span>
                         <span class="card-badge">RAG</span>
+                        <span class="card-badge">LangGraph</span>
+                        <span class="card-badge">MCP</span>
+                        <span class="card-badge">PostgreSQL</span>
                         <span class="card-badge">MongoDB</span>
                         <span class="card-badge">Azure SQL</span>
                         <span class="card-badge">DataHub</span>
@@ -171,10 +174,11 @@
                         <span class="card-badge">OpenAPI/Swagger</span>
                       </div>
                       <p class="description text-white py-md-2" style="line-height: 1.6;">
-                        • Built an LLM-driven pipeline connecting MongoDB and Azure SQL to DataHub, auto-generating a semantic ontology layer with human-in-the-loop approval to power downstream RAG agent retrieval.<br>
-                        • Engineered an end-to-end, self-healing test automation pipeline: LLMs generate functional API test suites from OpenAPI/Swagger specs, execute runtime validations, and on failure autonomously hand off to Devin AI, which diagnoses logs, synthesizes source code fixes, and opens pull requests for peer review.<br>
-                        • Developed an LLM-backed schema generation engine to dynamically compile structured JSON and form schemas, enforcing prompt sanitization, schema constraints, and validation logic.<br>
-                        • Worked on the core platform as a Full-Stack Engineer to implement multiple features across frontend and backend systems.
+                        • Architected a LangGraph agent execution engine with ReAct-style plan, execute, evaluate, and replan loops, durable human-in-the-loop approvals, and PostgreSQL checkpoints.<br>
+                        • Built an LLM pipeline connecting MongoDB and Azure SQL to DataHub to generate a human-approved semantic ontology for RAG retrieval, improving accuracy by 28% and reducing token usage by up to 30%.<br>
+                        • Integrated MCP tool execution across REST connectors, allow-listed SQL, and remote servers, with JSON schema validation and a unified gateway for Azure OpenAI, Claude, and Gemini.<br>
+                        • Engineered a self-healing API test pipeline that generates tests from OpenAPI/Swagger specs at 98% accuracy, runs validations, and hands failures to Devin AI for diagnosis and pull request creation.<br>
+                        • Implemented multi-tenant governance with tenant isolation, Entra ID JWT validation, PII redaction, Redis spend caps, audit logging, OpenTelemetry tracing, and LLM-as-a-Judge evaluations.
                       </p>
                     </div>
                   </li>
@@ -206,7 +210,7 @@
                         <span class="card-badge">WCAG</span>
                       </div>
                       <p class="description text-white py-md-2" style="line-height: 1.6;">
-                        • Delivered a large-scale multi-tenant platform 50% ahead of schedule; built secure FastAPI RESTful APIs with RBAC, data isolation, and Azure Entra ID SSO.<br>
+                        • Delivered a large-scale multi-tenant platform 25% ahead of schedule; built secure FastAPI RESTful APIs with RBAC, data isolation, and Azure Entra ID SSO.<br>
                         • Designed dynamic configuration APIs and integrated MapLibre for geospatial visualization; built dual portals (Citizen & Staff) for end-to-end case workflows.<br>
                         • Developed scalable React + Redux frontends with WCAG 2.1 AA compliance and Azure Blob Storage for tenant-aware file management.<br>
                         • Built interactive insights dashboard with Chart.js and D3.js tree visualizations and a conversational chatbot for natural language data querying.<br>
@@ -274,12 +278,15 @@
             <!-- Languages -->
             <div class="col-12 col-md-6 col-lg-3">
               <div class="skills-card p-4 rounded-3">
-                <h3 class="h5 text-white mb-3 fw-bold">Languages</h3>
+                <h3 class="h5 text-white mb-3 fw-bold">Languages & Data</h3>
                 <div class="d-flex flex-wrap gap-2">
                   <span class="card-badge">Python</span>
                   <span class="card-badge">JavaScript</span>
                   <span class="card-badge">TypeScript</span>
                   <span class="card-badge">SQL</span>
+                  <span class="card-badge">PostgreSQL</span>
+                  <span class="card-badge">MongoDB</span>
+                  <span class="card-badge">Redis</span>
                   <span class="card-badge">HTML</span>
                   <span class="card-badge">CSS</span>
                 </div>
@@ -297,6 +304,9 @@
                   <span class="card-badge">MUI</span>
                   <span class="card-badge">Bootstrap</span>
                   <span class="card-badge">Swagger</span>
+                  <span class="card-badge">SQLAlchemy</span>
+                  <span class="card-badge">Pydantic</span>
+                  <span class="card-badge">OpenAPI</span>
                 </div>
               </div>
             </div>
@@ -308,8 +318,12 @@
                 <div class="d-flex flex-wrap gap-2">
                   <span class="card-badge">Azure</span>
                   <span class="card-badge">Docker</span>
+                  <span class="card-badge">Kubernetes / AKS</span>
                   <span class="card-badge">Git</span>
                   <span class="card-badge">CI/CD</span>
+                  <span class="card-badge">OpenTelemetry</span>
+                  <span class="card-badge">Entra ID</span>
+                  <span class="card-badge">RBAC</span>
                 </div>
               </div>
             </div>
@@ -321,10 +335,54 @@
                 <div class="d-flex flex-wrap gap-2">
                   <span class="card-badge">LLM Workflows</span>
                   <span class="card-badge">Agentic Systems</span>
-                  <span class="card-badge">API Testing</span>
+                  <span class="card-badge">LangGraph</span>
+                  <span class="card-badge">MCP</span>
+                  <span class="card-badge">RAG</span>
                   <span class="card-badge">DataHub</span>
+                  <span class="card-badge">Azure AI Search</span>
+                  <span class="card-badge">pgvector / ChromaDB</span>
+                  <span class="card-badge">LLM Evaluation</span>
+                  <span class="card-badge">Human-in-the-Loop</span>
                   <span class="card-badge">Devin AI</span>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section certifications" id="certifications" aria-label="certifications">
+        <div class="container">
+          <h2 class="headline headline-2 section-title">
+            <span class="span">Certifications</span>
+          </h2>
+          <p class="section-text">
+            Professional credentials and continuous learning
+          </p>
+
+          <div class="row g-4 mt-2">
+            <div class="col-12 col-md-4">
+              <div class="skills-card p-4 rounded-3 h-100">
+                <h3 class="h5 text-white mb-2 fw-bold">Claude Certified Architect – Foundations</h3>
+                <p class="text-muted mb-3">Anthropic</p>
+                <a href="https://www.credly.com/badges/71bfbb01-20ee-466b-abb0-27ef2d2470f9"
+                  target="_blank" rel="noopener" class="card-btn">View Credential</a>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="skills-card p-4 rounded-3 h-100">
+                <h3 class="h5 text-white mb-2 fw-bold">Modern React with Redux</h3>
+                <p class="text-muted mb-3">Udemy · 2024</p>
+                <span class="card-badge">React</span>
+                <span class="card-badge">Redux</span>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="skills-card p-4 rounded-3 h-100">
+                <h3 class="h5 text-white mb-2 fw-bold">Applied Data Science Lab</h3>
+                <p class="text-muted mb-3">WorldQuant University · 2025</p>
+                <a href="https://www.credly.com/badges/d4b619cd-d905-477c-8b2e-74e6ea1a6357"
+                  target="_blank" rel="noopener" class="card-btn">View Credential</a>
               </div>
             </div>
           </div>
@@ -340,20 +398,21 @@
                 <span class="span">Behind the Pixels</span>
               </h2>
               <p class="section-text">
-                incase you want to know about me
+                a little about the engineer behind the work
               </p>
               <div class="content-section">
-                <p class="text-white"> Hey there! I'm not just a developer; I'm a dream weaver. There's an
-                  unparalleled joy in turning thoughts into tangible, digital realities. The satisfaction I feel when I
-                  look back at what I've created is my driving force. </p>
+                <p class="text-white"> I’m Aditya Singh, a Software Engineer with 3+ years of experience building
+                  scalable full-stack applications and production AI systems. I work across Python, FastAPI,
+                  PostgreSQL, React, and TypeScript to turn complex requirements into reliable digital products. </p>
 
-                <p class="text-white"> Being at the intersection of development and design, I find the sweet spot where
-                  functionality meets aesthetics. My journey involves not just coding but crafting experiences. I thrive
-                  on the feeling of creating something that adds genuine value to people's lives. </p>
+                <p class="text-white"> My recent work focuses on agentic AI: designing LangGraph runtimes,
+                  Model Context Protocol integrations, RAG pipelines, human-in-the-loop workflows, and secure
+                  multi-tenant architectures. I care about measurable outcomes and have improved retrieval accuracy
+                  while reducing token usage through semantic ontology and hybrid search. </p>
 
-                <p class="text-white"> With a strong foundation in development, I bring a little extra to the table – a
-                  dash of design. This unique blend not only sets me apart from the crowd but also serves as a compass,
-                  guiding me to understand not just how to develop, but what to develop. </p>
+                <p class="text-white"> I enjoy bridging engineering and product needs—from accessible React portals
+                  and geospatial dashboards to durable APIs, cloud infrastructure, and LLM evaluation systems. I’m
+                  driven by building practical technology that solves real problems and creates lasting value. </p>
               </div>
             </div>
 
